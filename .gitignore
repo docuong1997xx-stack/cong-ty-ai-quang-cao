@@ -1,0 +1,9 @@
+# File đóng gói, tạo lại bằng cong-cu/dong-goi.py
+dist/
+__pycache__/
+
+# Repo công khai: không đưa bảng giá và hồ sơ khách thật lên
+ho-so-cong-ty.md
+/du-an/
+
+.env*
